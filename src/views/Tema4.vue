@@ -27,7 +27,7 @@
             .tarjeta.bg-color-6
               .p-4
                 h4.text-center.mb-3 Contacto
-                p.text-center.mb-0 Persona u organización de la cual se dispone de información básica, pero todavía no se ha determinado si existe una oportunidad comercial.
+                p.mb-0 Persona u organización de la cual se dispone de información básica, pero todavía no se ha determinado si existe una oportunidad comercial.
 
         .col-sm-12.col-md-6.col-lg-4.mb-4.mb-lg-0
           .tarjeta-avatar
@@ -35,7 +35,7 @@
             .tarjeta.bg-color-6
               .p-4
                 h4.text-center.mb-3 Prospecto
-                p.text-center.mb-0 Cliente potencial que presenta características compatibles con el público objetivo y sobre el cual existe información que permite considerar una posible oportunidad de venta.
+                p.mb-0 Cliente potencial que presenta características compatibles con el público objetivo y sobre el cual existe información que permite considerar una posible oportunidad de venta.
 
         .col-sm-12.col-md-6.col-lg-4
           .tarjeta-avatar
@@ -43,7 +43,7 @@
             .tarjeta.bg-color-6
               .p-4
                 h4.text-center.mb-3 Prospecto calificado
-                p.text-center.mb-0 Prospecto que, después de ser analizado, presenta una necesidad relacionada con la oferta y condiciones que justifican continuar con la gestión comercial.
+                p.mb-0 Prospecto que, después de ser analizado, presenta una necesidad relacionada con la oferta y condiciones que justifican continuar con la gestión comercial.
 
       p.mb-0(data-aos='fade-right') Esta diferenciación permite que el asesor comercial concentre sus esfuerzos en aquellos contactos con mayores posibilidades de avanzar en el proceso de compra.
 </template>

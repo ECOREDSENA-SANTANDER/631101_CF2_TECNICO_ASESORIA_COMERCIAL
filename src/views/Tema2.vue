@@ -41,7 +41,7 @@
         .col-sm-12.col-lg-10
           .bg-color-3.p-4.p-md-5.br-2
             .titulo-sexto.color-acento-contenido.mb-4
-              p.mb-0 #[b Figura 3.] Comportamiento de compra del consumidor
+              p.mb-0 #[b Figura 3.] Comportamiento de compra de los consumidores
             figure.mb-0
               img.mb-0(src='@/assets/curso/temas/t2/2.svg', alt='Aspectos que permiten conocer qué, por qué, dónde, cuándo, con qué frecuencia y en qué cantidad compran los consumidores.')
 
@@ -231,7 +231,7 @@
           img(src='@/assets/curso/temas/t2/21.png')
 
       .cajon.color-adicional.p-4.mb-4(data-aos='fade-right')
-        p.mb-0.text-center Por ejemplo, con la calidad, el precio, la innovación, el servicio, la experiencia, la tecnología o alguna característica particular de sus productos.
+        p.mb-0 Por ejemplo, con la calidad, el precio, la innovación, el servicio, la experiencia, la tecnología o alguna característica particular de sus productos.
       p.mb-0 Reconocer los diferentes mercados permite comprender que no todos los clientes compran por las mismas razones ni siguen el mismo proceso de decisión. Un consumidor final, una empresa industrial, un supermercado, una entidad pública y un comprador internacional tienen necesidades y condiciones diferentes; por ello, la prospección y la estrategia comercial deben adaptarse al tipo de cliente y al mercado en el que participa.
 </template>
 

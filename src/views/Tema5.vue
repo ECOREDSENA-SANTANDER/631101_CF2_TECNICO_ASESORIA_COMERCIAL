@@ -29,22 +29,22 @@
                   th #[b Ejemplos]
               tbody
                 tr
-                  td #[b Canales digitales]
+                  td Canales digitales
                   td Sitio web, redes sociales, correo electrónico.
                 tr
-                  td #[b Contacto directo]
+                  td Contacto directo
                   td Llamadas, mensajes, visitas comerciales.
                 tr
-                  td #[b Referidos]
+                  td Referidos
                   td Recomendaciones de clientes y contactos.
                 tr
-                  td #[b Eventos]
+                  td Eventos
                   td Ferias, exposiciones y encuentros comerciales.
                 tr
-                  td #[b Alianzas]
+                  td Alianzas
                   td Convenios con empresas y organizaciones.
                 tr
-                  td #[b Publicidad]
+                  td Publicidad
                   td Anuncios digitales, impresos y material promocional.
 
       .row.justify-content-center.align-items-center.mb-5(data-aos='fade-right')
