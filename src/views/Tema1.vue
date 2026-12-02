@@ -85,7 +85,7 @@
               .tarjeta.bg-color-4
                 .p-4
                   h4.text-center.mb-3 Mercado potencial
-                  p.text-center.mb-0 Conjunto de personas u organizaciones que podrían tener interés en una determinada oferta.
+                  p.mb-0 Conjunto de personas u organizaciones que podrían tener interés en una determinada oferta.
 
         .col-sm-12.col-md-6.col-lg-4.mb-4
             .tarjeta-avatar
@@ -93,7 +93,7 @@
               .tarjeta.bg-color-4
                 .p-4
                   h4.text-center.mb-3 Mercado total
-                  p.text-center.mb-0 Conjunto de compradores actuales y potenciales que pueden conformar el mercado de un producto o servicio.
+                  p.mb-0 Conjunto de compradores actuales y potenciales que pueden conformar el mercado de un producto o servicio.
 
         .col-sm-12.col-md-6.col-lg-4.mb-4
             .tarjeta-avatar
@@ -101,7 +101,7 @@
               .tarjeta.bg-color-4
                 .p-4
                   h4.text-center.mb-3 Mercado disponible
-                  p.text-center.mb-0 Consumidores que, además de tener interés, cuentan con condiciones de acceso y capacidad para adquirir la oferta.
+                  p.mb-0 Consumidores que, además de tener interés, cuentan con condiciones de acceso y capacidad para adquirir la oferta.
 
         .col-sm-12.col-md-6.col-lg-4.mb-4.mb-lg-0
             .tarjeta-avatar
@@ -109,7 +109,7 @@
               .tarjeta.bg-color-4
                 .p-4
                   h4.text-center.mb-3 Mercado disponible calificado
-                  p.text-center.mb-0 Consumidores que cumplen las características o requisitos definidos para acceder a una determinada oferta.
+                  p.mb-0 Consumidores que cumplen las características o requisitos definidos para acceder a una determinada oferta.
 
         .col-sm-12.col-md-6.col-lg-4
             .tarjeta-avatar
@@ -117,7 +117,7 @@
               .tarjeta.bg-color-4
                 .p-4
                   h4.text-center.mb-3 Tamaño del mercado
-                  p.text-center.mb-0 Cantidad estimada de compradores que podrían existir para un producto o servicio.
+                  p.mb-0 Cantidad estimada de compradores que podrían existir para un producto o servicio.
 
       .titulo-tercer-nivel.mb-5(data-aos='fade-right')
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/1.svg')

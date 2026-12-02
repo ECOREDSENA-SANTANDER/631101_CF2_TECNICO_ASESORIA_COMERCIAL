@@ -96,7 +96,7 @@
               h4.mb-4 Productos de conveniencia
               p.mb-0 Son aquellos que el consumidor adquiere con frecuencia, de manera rápida y realizando poco esfuerzo para comparar alternativas. Generalmente son productos de uso cotidiano, de fácil acceso y disponibles en numerosos puntos de venta. Algunos ejemplos son alimentos básicos, bebidas, productos de aseo personal y artículos de limpieza. En estos casos, aspectos como la disponibilidad, el precio y la facilidad de compra pueden influir significativamente en la decisión.
             .col-sm-12.col-lg-6.d-none.d-lg-block
-              img(src='@/assets/curso/temas/t2/6.png')
+              img(src='@/assets/curso/temas/t2/22.png')
 
           .row.justify-content-center.align-items-center
             .col-sm-12.col-lg-6.mb-4.mb-lg-0
@@ -144,24 +144,24 @@
             .row.justify-content-center.mb-4
               .col-5
                 img(src='@/assets/curso/temas/t2/12.svg')
-            h4.text-center.mb-3 Productores
-            p.text-center.mb-0 Adquieren materias primas, equipos, insumos o servicios necesarios para elaborar otros bienes o prestar servicios. Por ejemplo, una fábrica de muebles compra madera, pinturas y herramientas.
+            h4.hcus-1.text-center.mb-3 Productores
+            p.mb-0 Adquieren materias primas, equipos, insumos o servicios necesarios para elaborar otros bienes o prestar servicios. Por ejemplo, una fábrica de muebles compra madera, pinturas y herramientas.
 
         .col-sm-12.col-md-6.col-lg-4.mb-4.mb-lg-0
           .tarjeta--boton.color-acento-contenido.p-4.p-md-5.h-100
             .row.justify-content-center.mb-4
               .col-5
                 img(src='@/assets/curso/temas/t2/13.svg')
-            h4.text-center.mb-3 Empresas u organizaciones usuarias
-            p.text-center.mb-0 Compran productos y servicios necesarios para desarrollar sus actividades, aunque estos no formen parte directamente del producto final. Por ejemplo, una empresa adquiere computadores, mobiliario o servicios de vigilancia para su funcionamiento.
+            h4.hcus-1.text-center.mb-3 Empresas u organizaciones usuarias
+            p.mb-0 Compran productos y servicios necesarios para desarrollar sus actividades, aunque estos no formen parte directamente del producto final. Por ejemplo, una empresa adquiere computadores, mobiliario o servicios de vigilancia para su funcionamiento.
 
         .col-sm-12.col-md-6.col-lg-4
           .tarjeta--boton.color-acento-contenido.p-4.p-md-5.h-100
             .row.justify-content-center.mb-4
               .col-5
                 img(src='@/assets/curso/temas/t2/14.svg')
-            h4.text-center.mb-3 Intermediarios industriales
-            p.text-center.mb-0 Adquieren productos para distribuirlos o comercializarlos posteriormente entre otras empresas u organizaciones.
+            h4.hcus-1.text-center.mb-3 Intermediarios industriales
+            p.mb-0 Adquieren productos para distribuirlos o comercializarlos posteriormente entre otras empresas u organizaciones.
 
       .cajon.color-adicional.p-4.p-md-5.mb-0(data-aos='fade-right')
         p.mb-4 Según la naturaleza de los bienes y servicios comercializados, los mercados industriales también pueden comprender productos agropecuarios y procedentes del mar, materias primas, productos técnicos o industriales, productos manufacturados y servicios.
