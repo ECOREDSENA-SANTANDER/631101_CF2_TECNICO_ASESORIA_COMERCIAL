@@ -12,7 +12,7 @@
           :style="{'background-image': `url(${require_src('@/assets/curso/temas/t1/1.png')})`}"
         )
         .bloque-texto-g__texto.p-5.d-flex.flex-column
-          p.mb-4 El cliente puede ser una persona, empresa u organización que adquiere un producto o contrata un servicio para satisfacer una necesidad o resolver una situación específica.
+          p.mb-4 El cliente puede ser una persona natural, una empresa u otra organización que adquiere un producto o contrata un servicio para satisfacer una necesidad.
           p.mb-0 En la actividad comercial, conocer al cliente permite identificar qué necesita, qué valora, cómo toma sus decisiones de compra y qué factores pueden influir para que elija una determinada oferta.
 
       p.mb-3(data-aos='fade-right') Es importante diferenciar los roles que pueden presentarse durante una compra. El comprador es quien realiza la adquisición; el consumidor es quien consume el producto, y el usuario es quien utiliza el producto o servicio.
@@ -37,7 +37,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/1.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Diferencia entre cliente y usuario
 
-      p.mb-5(data-aos='fade-right') La diferencia principal radica en la relación que cada uno establece con el producto o servicio; el cliente participa en la adquisición o contratación, mientras que el usuario es quien efectivamente lo utiliza. Esta distinción es especialmente importante en servicios, productos empresariales y compras destinadas a terceros.
+      p.mb-5(data-aos='fade-right') La diferencia principal radica en la relación que cada uno establece con el producto o servicio. El cliente participa en la adquisición o contratación, mientras que el usuario es quien efectivamente lo utiliza. Esta distinción es especialmente importante en servicios, productos empresariales y compras destinadas a terceros.
 
       .titulo-sexto.color-acento-contenido(data-aos='fade-right')
         p.mb-0 #[b Tabla 1.] Diferencias entre cliente y usuario
