@@ -310,7 +310,7 @@ export default {
         {
           nombre: 'Luz Karime Amaya Cabra',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicio - Regional Bolívar',
+          centro: 'Centro de Comercio y Servicio - Regional Atlántico',
         },
       ],
     },
